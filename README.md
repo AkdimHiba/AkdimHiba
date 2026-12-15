@@ -252,13 +252,6 @@ A Business Intelligence solution developed during my internship at Dislog Group 
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkdimHiba&bg_color=0D1117&color=22D3EE&line=22D3EE&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
-
-</div>
 
 ---
 
