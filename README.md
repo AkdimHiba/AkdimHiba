@@ -134,10 +134,20 @@ A transparent and privacy-preserving decision support platform combining Explain
 
 ### 👁️ Intelligent Health Protocol Monitoring
 
-[A real-time computer vision system for detecting mask wearing, drowsiness, mobile phone usage and glove wearing.
 
-**Technologies:** Python · YOLOv8 · OpenCV · MediaPipe]
-[![Repository](https://img.shields.io/badge/View%20Repository-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkdimHiba/Projet-de-Deep-Learning)
+### 👁️ Intelligent Health Protocol Monitoring — Deep Learning & Computer Vision
+
+A real-time intelligent monitoring system based on Deep Learning and Computer Vision.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-2563EB?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkdimHiba/Projet-de-Deep-Learning)
+
+---
 
 ### 📊 Sales Performance Dashboard
 
