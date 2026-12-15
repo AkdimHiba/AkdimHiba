@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./MEE.webp" width="165" alt="Hiba AKDIM"/>
+<img src="./MEE.png" width="180" alt="Hiba AKDIM"/>
 
 # HIBA AKDIM
 
