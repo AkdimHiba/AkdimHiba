@@ -1,9 +1,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:22D3EE&height=230&section=header&text=Hiba%20AKDIM&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%26%20Artificial%20Intelligence&descAlignY=55&descSize=20" width="100%"/>
+<img src="./MEE.webp" width="165" alt="Hiba AKDIM"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Data+Science+%26+AI+Master's+Student;Machine+Learning+%26+Deep+Learning;Generative+AI+%26+LLMs;Multimodal+RAG+%26+AI+Agents;Data+Analytics+%26+Business+Intelligence" />
+# HIBA AKDIM
+
+### Data Science & Artificial Intelligence
+
+**Master's Student | ENSA El Jadida | Morocco**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Machine+Learning+%26+Deep+Learning;Generative+AI+%26+LLMs;Multimodal+RAG+%26+AI+Agents;Computer+Vision+%26+Explainable+AI;Data+Analytics+%26+Business+Intelligence" alt="AI Specializations"/>
+
+**Open to a final-year internship — February 2027**
 
 <br/>
 
@@ -11,11 +19,10 @@
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hibaakdim07@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkdimHiba)
 
-![Profile Views](https://komarev.com/ghpvc/?username=AkdimHiba&color=0891B2&style=flat-square&label=Profile+Views)
-
 </div>
 
 ---
+
 
 ## 👩‍💻 About Me
 
