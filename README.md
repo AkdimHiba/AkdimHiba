@@ -134,9 +134,9 @@ A transparent and privacy-preserving decision support platform combining Explain
 
 ### 👁️ Intelligent Health Protocol Monitoring
 
-A real-time computer vision system for detecting mask wearing, drowsiness, mobile phone usage and glove wearing.
+[A real-time computer vision system for detecting mask wearing, drowsiness, mobile phone usage and glove wearing.
 
-**Technologies:** Python · YOLOv8 · OpenCV · MediaPipe
+**Technologies:** Python · YOLOv8 · OpenCV · MediaPipe](https://github.com/AkdimHiba/Projet-de-Deep-Learning)
 
 ### 📊 Sales Performance Dashboard
 
