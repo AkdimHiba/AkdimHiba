@@ -1,52 +1,67 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E8C4C4&height=220&section=header&text=Hiba%20AKDIM&fontSize=50&fontColor=594747&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%26%20Artificial%20Intelligence&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:22D3EE&height=230&section=header&text=Hiba%20AKDIM&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%26%20Artificial%20Intelligence&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&pause=1000&color=B78484&center=true&vCenter=true&width=650&lines=Data+Science+%26+AI+Master's+Student;Machine+Learning+%26+Generative+AI;Multimodal+RAG+%26+AI+Agents;Passionate+about+Data+%26+Innovation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Data+Science+%26+AI+Master's+Student;Machine+Learning+%26+Deep+Learning;Generative+AI+%26+LLMs;Multimodal+RAG+%26+AI+Agents;Data+Analytics+%26+Business+Intelligence" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hiba%20Akdim-B78484?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hiba-akdim)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D8A7A7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hibaakdim07@gmail.com)
+<br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=AkdimHiba&color=B78484&style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hiba-akdim)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hibaakdim07@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkdimHiba)
+
+![Profile Views](https://komarev.com/ghpvc/?username=AkdimHiba&color=0891B2&style=flat-square&label=Profile+Views)
 
 </div>
 
-## 🌸 About Me
+---
 
-- 🎓 Master's student in Data Science & Artificial Intelligence at ENSA El Jadida.
+## 👩‍💻 About Me
+
+I am a Master's student in **Data Science & Artificial Intelligence** at ENSA El Jadida, passionate about building intelligent solutions and transforming data into actionable insights.
+
+- 🎓 Currently pursuing a Master's degree in Data Science & AI.
 - 🤖 Passionate about Machine Learning, Deep Learning and Generative AI.
-- 🧠 Interested in LLMs, Multimodal RAG and AI Agents.
+- 🧠 Interested in LLMs, Multimodal RAG and Agentic AI.
+- 👁️ Building Computer Vision applications.
 - 🔍 Exploring Explainable AI and Federated Learning.
-- 📊 Previous internship in Business Intelligence & Data Analytics.
-- 🌱 Always learning and building intelligent solutions.
-- 💼 Seeking a final-year internship starting February 2027.
+- 📊 Previous experience in Business Intelligence and Data Analytics.
+- 🚀 Continuously learning and exploring emerging AI technologies.
+- 💼 Open to a final-year internship (PFE) starting February 2027.
+- 📍 Morocco.
 
 ---
 
-## 💻 Technical Skills
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Artificial Intelligence & Machine Learning
+### Machine Learning & Deep Learning
 
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-Explainable%20AI-2563EB?style=for-the-badge)
+![Flower](https://img.shields.io/badge/Flower-Federated%20Learning-FFCA28?style=for-the-badge&logoColor=black)
+
+### Generative AI & NLP
+
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![RAG](https://img.shields.io/badge/Multimodal%20RAG-0891B2?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-2563EB?style=for-the-badge)
+![QLoRA](https://img.shields.io/badge/QLoRA-Fine%20Tuning-7C3AED?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-0F766E?style=for-the-badge)
+
+### Computer Vision
+
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-7139D5?style=for-the-badge)
-![Flower](https://img.shields.io/badge/Flower-Federated%20Learning-FFCA28?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-Explainable%20AI-B78484?style=for-the-badge)
-
-### Generative AI & LLMs
-
-![RAG](https://img.shields.io/badge/Multimodal%20RAG-B78484?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-Generative%20AI-D8A7A7?style=for-the-badge)
-![QLoRA](https://img.shields.io/badge/QLoRA-Fine%20Tuning-9467BD?style=for-the-badge)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
 
 ### Data Analysis & Visualization
 
@@ -55,18 +70,21 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black)
 
 ### Databases & Big Data
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
+![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=for-the-badge)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop-FFCC00?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![ETL](https://img.shields.io/badge/ETL-0369A1?style=for-the-badge)
 
-### Tools & Deployment
+### Development, MLOps & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -74,35 +92,87 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![MLOps](https://img.shields.io/badge/MLOps-0F766E?style=for-the-badge)
+![UML](https://img.shields.io/badge/UML-2563EB?style=for-the-badge)
+![Scrum](https://img.shields.io/badge/Scrum-16A34A?style=for-the-badge)
+
+### Cloud Computing
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| 📚 [MAINTiDOC](https://github.com/AkdimHiba/maintidoc-san) | Multimodal AI assistant for industrial maintenance | RAG, LLMs, AI Agents |
-| 🧠 Explainable AI Decision Support | Transparent and privacy-preserving AI platform | SHAP, Flower, Docker |
-| 👁️ Intelligent Health Protocol Monitoring | Real-time computer vision system | YOLOv8, OpenCV, MediaPipe |
-| 📊 Sales Performance Dashboard | Business Intelligence and sales analytics | Power BI, SQL Server, DAX |
+### 📚 MAINTiDOC — Multimodal AI Assistant
+
+An intelligent assistant designed for industrial maintenance, combining multimodal document analysis, Retrieval-Augmented Generation and AI agents to provide grounded answers and assist maintenance workflows.
+
+**Key features:**
+
+- Multimodal document and image analysis.
+- Retrieval-Augmented Generation (RAG).
+- Agentic workflows.
+- Source-grounded responses.
+- Maintenance ticket preparation with human validation.
+
+**Technologies:** Python · LLMs · RAG · LangGraph · Streamlit · Docker
+
+[![Repository](https://img.shields.io/badge/View%20Repository-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkdimHiba/maintidoc-san)
+
+### 🧠 Explainable AI Decision Support Platform
+
+A transparent and privacy-preserving decision support platform combining Explainable AI and Federated Learning.
+
+**Technologies:** Python · SHAP · Flower · Machine Learning · Docker
+
+### 👁️ Intelligent Health Protocol Monitoring
+
+A real-time computer vision system for detecting mask wearing, drowsiness, mobile phone usage and glove wearing.
+
+**Technologies:** Python · YOLOv8 · OpenCV · MediaPipe
+
+### 📊 Sales Performance Dashboard
+
+A Business Intelligence solution developed to analyze sales performance, customer behavior, salesperson performance and product indicators.
+
+**Technologies:** Power BI · SQL Server · DAX · Data Analytics
+
+---
+
+## 💼 Professional Experience
+
+### Business Intelligence & Data Analytics Intern
+
+**Dislog Group | April 2025 – June 2025**
+
+- Developed an interactive sales performance dashboard.
+- Analyzed sales, customers, salespeople and product performance.
+- Worked with SQL Server, Power BI and DAX.
+- Generated actionable business insights.
 
 ---
 
 ## 🎓 Education
 
-- **Master's in Data Science & Artificial Intelligence** — ENSA El Jadida | 2025 – Present
-- **Bachelor's in Information Systems & Digital Transformation** — FST Settat | 2024 – 2025
-- **DEUST in Mathematics, Computer Science & Physics** — FST Settat | 2021 – 2024
+| Degree | Institution | Period |
+|---|---|---|
+| Master's in Data Science & Artificial Intelligence | ENSA El Jadida | 2025 – Present |
+| Bachelor's in Information Systems & Digital Transformation | FST Settat | 2024 – 2025 |
+| DEUST in Mathematics, Computer Science & Physics | FST Settat | 2021 – 2024 |
 
 ---
 
 ## 🏅 Certifications
 
-- AWS Academy — Cloud Fundamentals
-- AWS Academy — Generative AI Foundations
+- AWS Academy Graduate — Cloud Fundamentals
+- AWS Academy Graduate — Generative AI Foundations
 - AWS Academy — Data Engineering (In progress)
-- HP LIFE — Data Analysis & AI
-- Google Cloud — Data Analytics & Data Sharing Skills Badges
+- HP LIFE — Data Analysis
+- HP LIFE — AI for Beginners
+- Google Cloud Skills Badge — Data Analytics
+- Google Cloud Skills Badge — Data Sharing
 
 ---
 
@@ -110,22 +180,44 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AkdimHiba&show_icons=true&hide_border=true&bg_color=FFF7F5&title_color=B78484&icon_color=B78484&text_color=594747" width="48%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AkdimHiba&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=FFFFFF"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkdimHiba&layout=compact&hide_border=true&bg_color=FFF7F5&title_color=B78484&text_color=594747" width="40%"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkdimHiba&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF"/>
 
-<img src="https://streak-stats.demolab.com?user=AkdimHiba&hide_border=true&background=FFF7F5&ring=B78484&fire=B78484&currStreakLabel=B78484" width="65%"/>
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=AkdimHiba&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=94A3B8&dates=94A3B8"/>
 
 </div>
 
 ---
 
+## 📈 Contribution Activity
+
 <div align="center">
 
-### 🌷 Let's connect and build something meaningful!
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkdimHiba&bg_color=0D1117&color=22D3EE&line=22D3EE&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🌐 Languages
+
+![Arabic](https://img.shields.io/badge/Arabic-Native-0891B2?style=flat-square)
+![French](https://img.shields.io/badge/French-B2-2563EB?style=flat-square)
+![English](https://img.shields.io/badge/English-B2-0F766E?style=flat-square)
+
+---
+
+<div align="center">
+
+### Let's Connect & Build Intelligent Solutions
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hiba-akdim)
 
 *"Turning data into insights and ideas into intelligent solutions."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E8C4C4&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:22D3EE&height=120&section=footer" width="100%"/>
 
 </div>
