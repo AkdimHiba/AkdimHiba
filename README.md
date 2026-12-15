@@ -136,7 +136,8 @@ A transparent and privacy-preserving decision support platform combining Explain
 
 [A real-time computer vision system for detecting mask wearing, drowsiness, mobile phone usage and glove wearing.
 
-**Technologies:** Python · YOLOv8 · OpenCV · MediaPipe](https://github.com/AkdimHiba/Projet-de-Deep-Learning)
+**Technologies:** Python · YOLOv8 · OpenCV · MediaPipe]
+[![Repository](https://img.shields.io/badge/View%20Repository-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkdimHiba/Projet-de-Deep-Learning)
 
 ### 📊 Sales Performance Dashboard
 
